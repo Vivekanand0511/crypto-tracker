@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "CryptoTracker/mongo-java-driver-3.12.14.jar"
+    ]
+}
